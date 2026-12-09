@@ -57,6 +57,7 @@ mlruns/
 *.h5
 .gstack/
 .lesson-screen/
+.env
 
 .link-cache.json
 .claude/
